@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="f1e6a0ff-20b7-4ce9-936b-b68ff24b4fc0" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="file:///C:/Users/pma/source/repos/ErcotClient/schemas/Nodal.wsdl" Protocol="file" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="xmldsig-core-schema.xsd" MetadataType="Schema" ID="7fadc469-0b0f-4f47-9343-e9f9b2e7d705" SourceId="1" SourceUrl="file:///C:/Users/pma/source/repos/ErcotClient/schemas/xmldsig-core-schema.xsd" />
+    <MetadataFile FileName="Nodal.wsdl" MetadataType="Wsdl" ID="cc76765a-d95f-4695-aae7-b5be23f546f2" SourceId="1" SourceUrl="file:///C:/Users/pma/source/repos/ErcotClient/schemas/Nodal.wsdl" />
+    <MetadataFile FileName="WSS200401wssecurity-secext-10.xsd" MetadataType="Schema" ID="a964225f-6716-470d-ad35-5d8fbb4e79c7" SourceId="1" SourceUrl="file:///C:/Users/pma/source/repos/ErcotClient/schemas/WSS200401wssecurity-secext-10.xsd" />
+    <MetadataFile FileName="Message.xsd" MetadataType="Schema" ID="1a8e742a-82b6-4009-9cd6-7dcb365a2aae" SourceId="1" SourceUrl="file:///C:/Users/pma/source/repos/ErcotClient/schemas/Message.xsd" />
+    <MetadataFile FileName="WSS200401wssecurity-utility-10.xsd" MetadataType="Schema" ID="79831d8e-6f4e-4806-b340-7db6d6ff3136" SourceId="1" SourceUrl="file:///C:/Users/pma/source/repos/ErcotClient/schemas/WSS200401wssecurity-utility-10.xsd" />
+    <MetadataFile FileName="xml.xsd" MetadataType="Schema" ID="ba99c588-1a67-4c43-84a5-2302398561dc" SourceId="1" SourceUrl="http://www.w3.org/2001/xml.xsd" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>
